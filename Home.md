@@ -1,11 +1,11 @@
-# Le projet Atlas Lab
+# Le projet Atlas Labs
 
 
 
 ## Contexte
 
-Atlas Labs est une entreprise américaine fictive, spécialisée dans la recherche pharmaceutique et vente de médicaments.
-Afin de faciliter la prise de décision en matière de recrutement et de stratégie de Marque Employeur, Atlas Lab requiert un rapport Power BI à destination du département des Ressources Humaines.
+Atlas Labs est une entreprise américaine fictive, spécialisée dans la vente de médicaments.
+Afin de faciliter la prise de décision en matière de recrutement et de rétention, et d'orienter la stratégie de Marque Employeur, Atlas Labs requiert un rapport Power BI à destination du département des Ressources Humaines.
 
 Le rapport devra être organisé comme suit : 
 - Une page "Overview" (vu d'ensemble)
@@ -26,7 +26,18 @@ Mettre à disposition des visuels afin d'orienter la stratégie RH de l'entrepri
 
 ## Insights
 
+- Taux d'attrition élevé, avec 16.1% de turnover en moyenne sur les 10 dernières années, avec une moyenne du secteur située entre 7 et 15 % au niveau national. 
 
+- Recrutements en forte hausse en 2022, avec plus de 130 salariés actifs 2021 : une reprise après la chute du nombre d'employés (seulement 99) en 2022.
+Objectif : Consulter les départements Sales, Marketing et IT pour définir leur besoins en 2023.
+
+- Attrition est en légère hausse : elle passe de 18% en 2021 à 19 % en 2022. Mais cela constitue une amélioration par rapport à 2020 (28%).
+Objectif : Atteindre un turnover inférieur à 15 % pour 2023.
+
+- Le plus gros département en termes d'effectifs est IT, avec 67 % de la masse salariale. Cela s'explique par l'accélération de la digitalisation au sein de Atlas Labs, un enjeux stratégique, en particulier après la pandémie où la vente de médicaments s'effectuait principalement en ligne.
 
 ## Recommandations
+
+## Prochaines étapes 
+
 
