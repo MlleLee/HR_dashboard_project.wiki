@@ -26,15 +26,33 @@ Mettre à disposition des visuels afin d'orienter la stratégie RH de l'entrepri
 
 ## Insights
 
+### Vue d'ensemble
+
 - Taux d'attrition élevé, avec 16.1% de turnover en moyenne sur les 10 dernières années, avec une moyenne du secteur située entre 7 et 15 % au niveau national. 
 
 - Recrutements en forte hausse en 2022, avec plus de 130 salariés actifs 2021 : une reprise après la chute du nombre d'employés (seulement 99) en 2022.
+
 Objectif : Consulter les départements Sales, Marketing et IT pour définir leur besoins en 2023.
 
 - Attrition est en légère hausse : elle passe de 18% en 2021 à 19 % en 2022. Mais cela constitue une amélioration par rapport à 2020 (28%).
+
 Objectif : Atteindre un turnover inférieur à 15 % pour 2023.
 
 - Le plus gros département en termes d'effectifs est IT, avec 67 % de la masse salariale. Cela s'explique par l'accélération de la digitalisation au sein de Atlas Labs, un enjeux stratégique, en particulier après la pandémie où la vente de médicaments s'effectuait principalement en ligne.
+
+### Démographie
+
+- Le plus Senior des salariés n'a que 51 ans, ce qui semble indiquer que nous ne parvenons pas à attirer les profils senior et /ou les retenir. Des Seniors plus âgés feraient bénéficier Atlas Labs de leur expertise, en particulier pour ce qui est du département Sales, d'autant plus que c'est ce segment de la population qui est le plus à même d'acheter des produits pharmaceutiques. Avoir plus d'employés Senior, c'est avoir une meilleure compréhension de ce segment de marché. Cela bénéficierait aussi à la marque employeur en faisant la promotion de la diversité de nos effectifs.
+
+Objectif : Identifier pourquoi la personne la plus expérimentée n'a pas plus de 60 ans, et répondre à ce gap en travaillant la rétention des Seniors au sein de nos effectifs, ainsi que leur recrutement.
+
+- 65 % des effectifs ont moins de 30 ans : il y a donc un manque de représentativité et de séniorité au sein des équipes.
+
+Objectif : explorer quelles opportunités peuvent être ouvertes pour des profils plus seniors en consultant l'ensemble des départements et en retravaillant le plan de charge.
+
+- Les objectifs en termes d'égalité homme/femme est presque atteint, mais il reste du travail, et il faut identifier la répartition des genres au sein des départements, des postes cadres et non-cadres, et des types de contrats.
+
+- Pour ce qui est des données ethniques (légales aux Etats-Unis)
 
 ## Recommandations
 
