@@ -52,7 +52,16 @@ Objectif : explorer quelles opportunités peuvent être ouvertes pour des profil
 
 - Les objectifs en termes d'égalité homme/femme est presque atteint, mais il reste du travail, et il faut identifier la répartition des genres au sein des départements, des postes cadres et non-cadres, et des types de contrats.
 
-- Pour ce qui est des données ethniques (légales aux Etats-Unis)
+- Pour ce qui est des données ethniques (légales aux États-Unis), les effectifs sont principalement constitués de caucasiens (64%) avec une rémunération élevée par rapport aux autres groupes (à l'exception des Hawaïens natifs.
+
+Objectif : diversifier les effectifs et analyser plus en profondeur les écarts de rémunération en fonction du groupe ethnique.
+
+- Pour ce qui est du statut marital, environ 46 % des effectifs sont mariés : il peut être intéressant de passer en revue les avantages salariés, notamment les options couverture maladie offertes par l'entreprise pour optimiser l'offre disponible. Par ailleurs, avec 22 % de divorcés en plus des effectifs mariés, il faudrait récupérer les données concernant le nombre d'enfant des salariés.
+
+Objectif : Vérifier si l'assurance santé des salariés est adaptée, s'il existe des avantages pour les parents et comment les améliorer car cela pourrait attirer des talents (en particulier des profils seniors) et faciliter l'accès à des postes à responsabilités pour les familles monoparentales (en particulier les femmes).
+
+### Performance
+
 
 ## Recommandations
 
