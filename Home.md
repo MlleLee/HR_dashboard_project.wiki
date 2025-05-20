@@ -83,7 +83,13 @@ Objectif : Réduire l'attrition en :
 - échangeant avec les équipes pour identifier leur pain points,
 - retravaillant les objectifs à atteindre avec l'aide managers pour trouver un compromis entre stratégie et pain point des équipes
 
-- 
+- L'attrition est également plus élevée chez les recruteurs (37.5%) et les data scientists (23.8%).
+
+- Les salariés effectuant des déplacements professionnels sont les plus à même de quitter l'entreprise : pour réduire le turnover, il faut à la fois réétudier quels profils recruter aux postes concernés (probablement des commerciaux) ainsi que la politique concernant ces déplacements (étudier les visioconférences, l'optimisation des déplacements, la prise en charge des frais).
+Objectif: Retravailler le besoin de déplacement et le recrutement.
+
+- Enfin, parmi les salariés ayant quitté l'entreprise, 30.5 % effectuaient des heures supplémentaires.
+Objectif : Analyser le plan de charge et recruter si besoin pour soulager les équipes, ou mettre à disposition des outils pour automatiser un maximum de tâches (IA, logiciels métier), mieux récompenser les heures supplémentaires (primes, jours de repos supplémentaire, télétravail).
 
 ## Recommandations
 
