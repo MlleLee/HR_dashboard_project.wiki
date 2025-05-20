@@ -78,23 +78,46 @@ Il faut aussi analyser les éléments démographiques pour vérifier si une popu
 
 - L'attrition est en légère hausse sur 2022, mais cela reste une amélioration suie à 2020 où elle a battu des records (22%).
 - L'attrition est plus forte au sein du département Sales, en particulier chez les commerciaux. Cela peut s'expliquer d'une part par la transformation digitale qui s'est accélérée en 2020, réduisant le besoin de commerciaux (il y a d'ailleurs un fort taux d'attrition chez les managers également), et la pression du chiffre dans ce métier.
+
 Objectif : Réduire l'attrition en : 
 - réajustant le besoin d'effectifs au sein du département pour répondre à la stratégie d'entreprise,
 - échangeant avec les équipes pour identifier leur pain points,
-- retravaillant les objectifs à atteindre avec l'aide managers pour trouver un compromis entre stratégie et pain point des équipes
+- retravaillant les objectifs à atteindre avec l'aide des managers pour trouver un compromis entre stratégie et pain point des équipes
 
-- L'attrition est également plus élevée chez les recruteurs (37.5%) et les data scientists (23.8%).
+- L'attrition est également plus élevée chez les recruteurs (37.5%), ce qui peut être dû au fort turnover des autres départements et les data scientists (23.8%).
 
 - Les salariés effectuant des déplacements professionnels sont les plus à même de quitter l'entreprise : pour réduire le turnover, il faut à la fois réétudier quels profils recruter aux postes concernés (probablement des commerciaux) ainsi que la politique concernant ces déplacements (étudier les visioconférences, l'optimisation des déplacements, la prise en charge des frais).
-Objectif: Retravailler le besoin de déplacement et le recrutement.
+Objectif: Ré-évaluer le besoin de déplacement, et adapter le recrutement.
 
 - Enfin, parmi les salariés ayant quitté l'entreprise, 30.5 % effectuaient des heures supplémentaires.
 Objectif : Analyser le plan de charge et recruter si besoin pour soulager les équipes, ou mettre à disposition des outils pour automatiser un maximum de tâches (IA, logiciels métier), mieux récompenser les heures supplémentaires (primes, jours de repos supplémentaire, télétravail).
 
 ## Recommandations
 
+### Enrichissement des données
+
+- Collecter des données relatives à la composition familiale des employés pour ajuster les avantages disponibles
+- Collecter des données relatives aux les écarts de rémunération entre hommes/femmes et entre groupes ethniques afin d'ajuster la stratégie de recrutement
+- Collecter des données financières pour évaluer les coûts et le budget disponible pour mettre en place des solutions
+- Collecter les avis Glassdoor pour analyser des données qualitatives
+
+### Opérations
+
+- Réfléchir à un partenariat avec les agences de recrutements pour recruter plus de profils senior afin de diversifier les effectifs en 2023
+- Mettre en place un système e-NPS trimestriel afin de mesurer la satisfaction des salariés et d'anticiper leur attentes
+- Effectuer des points tous les 2 mois entre HRBP et salariés afin de recueillir du feedback concernant les missions, le management, les perspectives d'évolution au sein d'Atlas Labs
+- Mettre en place des 1-to-1 obligatoires tous les 15 jours entre salariés et managers pour obtenir du feedback, ajuster la charge de travail, recueillir le besoin en termes d'effectifs/outils/process/formations
+- Retravailler l'évolution de carrière et la mise à disposition de formation pour motiver les effectifs juniors à rester
+- Évaluer les risques psycho-sociaux
+- Réduire les déplacements professionnels grâce à la digitalisation (vente en ligne, visioconférences)
 
 
 ## Prochaines étapes 
+
+- Faire un point data avec l'équipe informatique pour compléter les analyses
+- Travailler avec les managers sur le plan de charge 2023 avant de lancer la campagne de recrutement
+- Solliciter le service marketing pour évaluer les avis Glassdoor et améliorer la marque employeur
+- Benchmarker les solutions d'e-NPS sous 2 semaines
+- Faire un état des lieux des points entre les salariés, leur HRBP, et leur manager
 
 
