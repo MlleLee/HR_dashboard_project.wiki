@@ -62,6 +62,28 @@ Objectif : Vérifier si l'assurance santé des salariés est adaptée, s'il exis
 
 ### Performance
 
+- Cette page devrait être accessible aux Managers (via un système de rôle) pour les entretiens annuels, avec un système d'alerte 3 semaines avant le prochain entretien annuel
+- Il manque aussi le poste occupé par le salarié et le nom du manager.
+
+- Globalement, le niveau de satisfaction s'est amélioré depuis 2021.
+
+Objectif : Identifier les missions ayant un taux de satisfaction global bas pour répondre au problème avec l'appui des managers, et retravailler notre politique d'équilibre Vie pro/ vie perso, notamment en analysant la charge de travail des équipes, l'impact du télétravail et les objectifs de l'entreprise.
+
+### Attrition
+
+- L'attrition est plus élevée chez les nouveaux arrivants (entre 31.6 et 34.5 %) : cela peut être dû à un mauvais cadrage lors du recrutement, un problème d'onboarding, à un mauvais calibrage des objectifs qui met trop de pression sur les nouveaux salariés, au contrecoup de la pandémie, à la culture d'entreprise (avec les millénials arrivent sur le marché du travail).
+
+Objectif : réduire l'attrition à moins de 15 % pour les salariés présents dans l'entreprise depuis moins de 5 ans en enquêtant auprès d'elles pour identifier les pain points à l'arrivée, et quels départements sont les plus touchés par cette attrition prématurée. 
+Il faut aussi analyser les éléments démographiques pour vérifier si une population particulière quitte l'entreprise en moins de 5 ans.
+
+- L'attrition est en légère hausse sur 2022, mais cela reste une amélioration suie à 2020 où elle a battu des records (22%).
+- L'attrition est plus forte au sein du département Sales, en particulier chez les commerciaux. Cela peut s'expliquer d'une part par la transformation digitale qui s'est accélérée en 2020, réduisant le besoin de commerciaux (il y a d'ailleurs un fort taux d'attrition chez les managers également), et la pression du chiffre dans ce métier.
+Objectif : Réduire l'attrition en : 
+- réajustant le besoin d'effectifs au sein du département pour répondre à la stratégie d'entreprise,
+- échangeant avec les équipes pour identifier leur pain points,
+- retravaillant les objectifs à atteindre avec l'aide managers pour trouver un compromis entre stratégie et pain point des équipes
+
+- 
 
 ## Recommandations
 
